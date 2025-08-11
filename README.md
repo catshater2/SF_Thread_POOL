@@ -24,7 +24,7 @@
 1. Склонировать репозиторий:
 
    ```bash
-   git clone https://github.com/amasovich/ThreadsWork.git
+   git clone https://github.com/catshater2/SF_Thread_POOL
    cd ThreadsWork
    ```
 2. Собрать проект:
