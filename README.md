@@ -160,7 +160,3 @@ minSpareThreads = 2
 Березняк Владимир
 
 Проект реализован в рамках учебного задания МИФИ
-
-GitHub: github.com/amasovich
-
-Telegram: @amasovich
